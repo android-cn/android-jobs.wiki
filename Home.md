@@ -18,13 +18,13 @@
 
 每列以 | 分割，添加示例如下：
 ```xml
-安居客 | [Android工程师](http://www.trinea.cn/jobs/anjuke-android-php-jobs/) | 13薪+季度奖金 mac 成长机会 | trinea.cn+job@gmail.com | 2014-09-20
+安居客 | [Android工程师](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | trinea.cn+job@gmail.com | 2014-09-20
 ```
 效果如下：
 
 公司  | JD地址 | 一句话诱惑 | 联系人 | 有效期
 :------------- | :------------- | :-------------  | :------------- | :------------- 
-安居客 | [Android工程师](http://www.trinea.cn/jobs/anjuke-android-php-jobs/) | 13薪+季度奖金 mac 成长机会 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com) | 2014-09-20
+安居客 | [Android工程师](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com) | 2014-09-20
 第一列若超过5个字或10个字符请简写  
 第二列若职位名超过10各自或20字符请简写  
 第三列请不要超过32个字或64个字符  
