@@ -12,19 +12,17 @@
 
 第三列为一句话诱惑  
 
-第四列为联系人信息，可以是邮件、qq等  
-
-第五列为有效期，必填项。格式为年-月-日  
+第四列为联系人信息和有效期(格式为年-月-日)，可以是邮件、qq等   
 
 每列以 | 分割，添加示例如下：
 ```xml
-安居客 | [Android工程师](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | trinea.cn+job@gmail.com | 2014-09-20
+安居客 | [Android工程师](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com 2014-12-31)
 ```
 效果如下：
 
-公司  | JD地址 | 一句话诱惑 | 联系人 | 有效期
-:------------- | :------------- | :-------------  | :------------- | :------------- 
-安居客 | [Android工程师](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com) | 2014-09-20
+公司  | JD地址 | 一句话诱惑 | 联系人 
+:------------- | :------------- | :-------------  | :-------------  
+安居客 | [Android工程师](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com 2014-12-31)
 第一列若超过5个字或10个字符请简写  
 第二列若职位名超过10各自或20字符请简写  
 第三列请不要超过32个字或64个字符  
