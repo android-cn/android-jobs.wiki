@@ -22,7 +22,7 @@
 
 公司  | JD 地址 | 一句话诱惑 | 联系人 
 :------------- | :------------- | :-------------  | :-------------  
-安居客 | [Android 开发](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com "2014-12-31")
+安居客 | [Android 开发](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com "有效期至 2014-12-31")
 第一列若超过5个字或10个字符请简写  
 第二列若职位名超过10各自或20字符请简写  
 第三列请不要超过32个字或64个字符  
