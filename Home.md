@@ -8,13 +8,13 @@
 ###二. 职位添加及编辑规范
 ####1. 添加职位详情文件  
 在 [首页](https://github.com/android-cn/android-jobs#android-%E5%85%A8%E5%9B%BD%E8%81%8C%E4%BD%8D%E5%88%97%E8%A1%A8--) 对应`城市文件夹`内按照 [XX 公司 Android.md](https://github.com/android-cn/android-jobs/blob/master/%E5%85%B6%E4%BB%96--JD/XX%20%E5%85%AC%E5%8F%B8%20Android.md) 规范新建自己职位介绍的 md 文件
-####2. 首页职位列表添加链接  
+####2. 首页职位列表添加内容  
 在 [首页](https://github.com/android-cn/android-jobs#android-%E5%85%A8%E5%9B%BD%E8%81%8C%E4%BD%8D%E5%88%97%E8%A1%A8--) 对应`城市表格`内添加一行内容，该行包含四列，每列内容如下
 
 **第一列：**公司名  
 
 **第二列：**职位介绍和链接，格式为`[职位名](职位链接)`  
-职位链接即为上面添加的职位详情链接，可用相对链接方式，整体类似：`[Android 开发](./北京--JD/阿里%20Android.md)` 
+职位链接即为上面添加的职位详情链接  
 
 **第三列：**一句话诱惑，请认真填写吸引你未来的伙伴，我会在 [微博 Trinea](http://weibo.com/trinea) 上用这句话进行转发  
 
