@@ -16,13 +16,13 @@
 **第二列：**职位介绍和链接，格式为`[职位名](职位链接)`  
 职位链接即为上面添加的职位详情链接  
 
-**第三列：**一句话诱惑，请认真填写吸引你未来的伙伴，我会在 [微博 Trinea](http://weibo.com/trinea) 上用这句话进行转发  
+**第三列：**一句话诱惑，请认真填写吸引你未来的伙伴，我们会在微信公众号 codekk (http://www.codekk.com/about) 上进行转发  
 
 **第四列：**联系人信息和有效期，格式为`[邮件](mailto:邮件 "有效期至 YYYY-MM-DD")`   
 
 每列以 `|` 分割，一行整体示例如下：
 ```xml
-安居客 | [Android 开发](https://github.com/android-cn/android-jobs/blob/master/%E4%B8%8A%E6%B5%B7--JD/%E5%AE%89%E5%B1%85%E5%AE%A2%20Android.md) | 13薪 季度奖金 足够成长空间 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com "有效期至 2015-12-31")
+安居客 | [Android 开发](./上海--JD/安居客 Android.md) | 13薪 季度奖金 足够成长空间 | [trinea.cn+job@gmail.com](mailto:trinea.cn+job@gmail.com "有效期至 2015-12-31")
 ```
 效果如下：
 
