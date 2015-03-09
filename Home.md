@@ -1,11 +1,11 @@
-如何添加职位及职位添加规范
+如何添加职位及内容规范
 ==========  
-###一. 如何添加新职位
+###一. 如何添加新职位——提交 PR
 点击右上方的`Fork`按钮 Fork 一份到自己的 GitHub  
-按照下面规范的两步添加好职位后，点击项目主页`Branch`旁边绿色的`Compare and Review`按钮提交即可  
-更具体可见：[Creating a pull request](https://help.github.com/articles/creating-a-pull-request/)  
+按照下面第二部分的两步添加好职位后，点击项目主页`Branch`旁边绿色的`Compare and Review`按钮提交即可  
+不清楚可参考：[Creating a pull request](https://help.github.com/articles/creating-a-pull-request/)  
 
-###二. 职位添加及编辑内容规范
+###二. 职位添加及内容规范
 ####1. 添加职位详情文件  
 在 [首页](https://github.com/android-cn/android-jobs#android-%E5%85%A8%E5%9B%BD%E8%81%8C%E4%BD%8D%E5%88%97%E8%A1%A8--) 对应`城市文件夹`内按照 [XX 公司 Android.md](https://github.com/android-cn/android-jobs/blob/master/%E5%85%B6%E4%BB%96--JD/XX%20%E5%85%AC%E5%8F%B8%20Android.md) 规范新建自己职位介绍的 md 文件
 
@@ -26,4 +26,4 @@
 ####4. 默认请在表格最后另起一行添加
 
 职位 Merge 后，会在最近的一个整点同步到 [www.codekk.com/jobs](http://www.codekk.com/jobs)  
-会在最近两天在微信公众号 [codekk](http://www.codekk.com/about) 及微博 [code-kk](http://www.weibo.com/codek2)上进行转发  
+会在最近两天在微信公众号 [codekk](http://mp.weixin.qq.com/s?__biz=MzAxNjI3MDkzOQ==&mid=202830586&idx=2&sn=6a06460f18b45b02e9c02fcdd77674f4#rd) 及微博 [code-kk](http://www.weibo.com/codek2)上进行转发  
